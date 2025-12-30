@@ -18,6 +18,7 @@ governing permissions and limitations under the License.
 #include "SVGStringParser.h"
 #include "xml/XMLParser.h"
 
+#include <cstring>
 #include <cmath>
 #include <limits>
 

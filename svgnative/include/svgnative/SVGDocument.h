@@ -20,6 +20,8 @@ governing permissions and limitations under the License.
 #include <map>
 #include <memory>
 #include <string>
+#include <cstring>
+#include <cstdint>
 #include <vector>
 
 #ifdef STYLE_SUPPORT
